@@ -1,0 +1,20 @@
+{
+  "name": "examready",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Free, privacy-first browser file tools for students and job applicants in India.",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node build.js --serve"
+  },
+  "dependencies": {
+    "@fontsource/inter": "5.2.6",
+    "@neslinesli93/qpdf-wasm": "0.3.0",
+    "jszip": "3.10.1",
+    "pdf-lib": "1.17.1",
+    "pdfjs-dist": "4.10.38",
+    "qrcode": "1.5.4",
+    "tesseract.js": "5.1.1"
+  }
+}
