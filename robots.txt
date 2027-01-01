@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /sw.js
-
-Sitemap: https://examready-tool.vercel.app/sitemap.xml
