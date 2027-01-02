@@ -345,16 +345,32 @@ export function build() {
   writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), sitemapXml, 'utf8');
 
   // site.webmanifest
+  // Keep id and name stable: the Microsoft Store app is built from this manifest
+  const shortcut = (name, short_name, url) => ({
+    name, short_name, url,
+    icons: [{ src: '/android-chrome-192x192.png', sizes: '192x192' }],
+  });
   const manifest = {
-    name: 'ExamReady — Free Exam Photo, PDF & Document Tools',
+    id: 'https://examready-tool.vercel.app/',
+    name: 'Photo Compressor ExamReady',
     short_name: 'ExamReady',
+    description: 'Resize exam photos and signatures to KB limits, and use free image and PDF tools in your browser.',
     start_url: '/',
+    scope: '/',
     display: 'standalone',
     background_color: '#FFFFFF',
     theme_color: '#FFFFFF',
+    lang: 'en',
+    dir: 'ltr',
+    categories: ['utilities', 'productivity', 'photo'],
     icons: [
-      { src: '/android-chrome-192x192.png', sizes: '192x192', type: 'image/png' },
-      { src: '/android-chrome-512x512.png', sizes: '512x512', type: 'image/png' },
+      { src: '/android-chrome-192x192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
+      { src: '/android-chrome-512x512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
+    ],
+    shortcuts: [
+      shortcut('Passport Photo (20-50KB)', 'Passport', '/tools/passport-photo'),
+      shortcut('Signature (10-20KB)', 'Signature', '/tools/signature-resize'),
+      shortcut('Exam Form Kit', 'Form Kit', '/exam-form-kit'),
     ],
   };
   writeFileSync(path.join(DIST_DIR, 'site.webmanifest'), JSON.stringify(manifest, null, 2), 'utf8');
