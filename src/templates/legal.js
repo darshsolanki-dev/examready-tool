@@ -9,6 +9,8 @@ export const LEGAL_PAGES = [
     description: 'Learn how ExamReady helps students and job applicants resize photos, signatures, and PDFs privately in the browser.',
     body: `
       <p><strong>ExamReady</strong> is a collection of 44 free browser-based file tools built for students and job applicants in India.</p>
+      <h2>Who makes it</h2>
+      <p>ExamReady is built and maintained by <strong>Darsh Solanki</strong>. Questions and bug reports are welcome at <a href="mailto:darshsolanki55@gmail.com">darshsolanki55@gmail.com</a>.</p>
       <h2>Why ExamReady exists</h2>
       <p>Application portals often require strict pixel dimensions, KB limits, or clean PDF formatting. ExamReady lets you prepare passport photos, signatures, handwritten declarations, and PDFs in seconds without installing software or uploading personal documents to third-party servers.</p>
       <h2>How it works</h2>
