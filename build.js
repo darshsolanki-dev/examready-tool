@@ -308,8 +308,8 @@ export function build() {
     writeFileSync(path.join(DIST_DIR, `${page.slug}.html`), html, 'utf8');
   }
 
-  // Copy favicons & app icons from reference/ if present
-  const refDir = path.join(__dirname, 'reference');
+  // Favicons and app icons (kept in src so they reach GitHub and Vercel)
+  const refDir = path.join(__dirname, 'src', 'assets', 'icons');
   for (const icon of [
     'favicon.ico',
     'favicon-16x16.png',
