@@ -34,6 +34,7 @@ export function renderLayout({
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${escapeHtml(title)}</title>
   <meta name="description" content="${escapeHtml(description)}">
+    <meta name="google-site-verification" content="0YcuwicVA8iD-HXQrXVZoGiYxso1DNrPqyInvMY0oc0">
   <meta name="theme-color" content="#FFFFFF">
   <link rel="canonical" href="${escapeHtml(canonicalUrl)}">
   <meta property="og:type" content="website">
