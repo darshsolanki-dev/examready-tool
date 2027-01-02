@@ -88,6 +88,7 @@ export function renderLayout({
     <div class="container site-footer-grid">
       <div>
         <p class="footer-heading">ExamReady</p>
+        <p>© 2027 ExamReady, by Darsh Solanki</p>
         <p>Free browser-based file tools for students and job applicants in India.</p>
         <p style="margin-bottom: 0;">All processing runs locally in your browser. Files and passwords never leave your device.</p>
       </div>
