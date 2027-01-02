@@ -488,3 +488,4 @@ build();
 if (process.argv.includes('--serve')) {
   serve();
 }
+
